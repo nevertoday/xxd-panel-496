@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 496"
+  short_description: "单线破框：把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体"
+  default_prompt: "Use $xxd-panel-496 to turn my photo into Frame-Breaking Monoline artwork."

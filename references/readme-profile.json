@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 496｜Frame-Breaking Monoline: keeps the photo and turns its subject, objects and motion into an American conceptual editorial illustration on pure white. Minimalist contours with playful scale disproportion anchor a razor-thin black geometric frame on the left, where a continuous uniform monoline coils densely inside, breaks out in loose loops and trails a sweeping arc to a compact lower-right subject. Unshaded flat fills and line density build form in one vivid photo-derived hue against minimal pure black, with ample empty white space, even margins and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-496 or asks for a conceptual editorial illustration, frame-breaking monoline or minimalist single-line artwork from a photo.",
+  "short_description": "单线破框：把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体",
+  "zh-CN": {
+    "name": "单线破框",
+    "tagline": "把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体。",
+    "look": "上半留着原照片，真实的摄影风貌、细节和现场光影都在。下半换成纯白底色上的美式概念编辑插画：从照片里提炼出主体、物件与动态，概括成极简轮廓并作出轻快的尺度错位。画法用等粗单线搭配无阴影平涂，先以细黑几何框定出边界，再让连续自由线在框内盘结聚密、破框打圈，并拉出弧线牵连到概括后的主体，靠线条疏密显出形体；色相随照片而变，锁定高调鲜亮基调，纯白底占绝大部分，只用从照片取来的高纯主色贯通线簇与局部细节，与极少纯黑形成鲜明对比，洁净明快、轻盈俏皮。细黑框与线簇落在偏左位置稳住重心，右下用小体量主体对角配重成非对称均衡，下半画面空白明显多于图形，各边留出清楚匀齐的页边距且不碰画边，空白处不添装饰，也不配任何文字，透出机智松弛的现代观念气息。",
+    "traits": [
+      "纯白底概念编辑插画",
+      "等粗单线与无阴影平涂",
+      "细黑几何框与破框绕线",
+      "尺度错位与拉弧牵连",
+      "高纯主色与极少纯黑",
+      "非对称大留白且不配文字"
+    ],
+    "good": [
+      "轮廓清晰、自带线条或轨迹感的物件与静物：带卷线的老式电话听筒、滴蜜的蜂蜜棒、飞在空中的风筝、色彩明快的花",
+      "动作鲜明、姿态舒展的人与宠物：扬起红裙旋转的舞者、伸爪拨线的小猫、骑车或跃起的身影",
+      "带有蜿蜒路径或回环动态的场景与设施：盘山公路、过山车弯轨、海边木栈道",
+      "主体与背景分明、带有一处鲜亮主色的晴朗照片，容易提炼成纯白底上的高纯单线与平涂细节"
+    ],
+    "poor": [
+      "人物、建筑和杂物密密麻麻且都想保留的热闹街景与大合影，画风只提炼极简轮廓与小体量主体",
+      "想保留暗调气氛、夜景灯光、厚重光影或丰富明暗层次的照片，设计会锁定纯白底上的高调无阴影平涂",
+      "需要严格还原真实比例、多色渐变或精密细节的证件照、产品图与写实建筑，样式会做尺度错位与单一主色概括",
+      "想画满整张画面、在空白处加装饰，或在设计里写标题和句子的需求，设计留出宽阔空白且不配任何文字"
+    ]
+  },
+  "en": {
+    "name": "Frame-Breaking Monoline",
+    "tagline": "Redraws your photo on pure white: a vivid monoline loops past a thin black frame to link a small subject.",
+    "look": "The upper half keeps the photograph as it was taken, with its real light, texture and detail intact. The lower half becomes an American conceptual editorial illustration on a pure white ground, distilling the subject, objects and motion into minimalist contours with playful scale disproportion. Drawn with uniform monoline strokes and unshaded flat fills, a razor-thin black geometric frame marks a crisp boundary while a continuous freehand line coils densely inside, spills past the border in loose loops and trails a sweeping arc to connect with the simplified subject, building form through line density; hues follow the photograph in a high-key vivid palette where pure white dominates, a single high-saturation accent runs through the tangled linework and a small detail against minimal pure black in sharp contrast, clean, lively, airy and playful. The frame and tangled line anchor the visual weight left of centre while the compact subject counterbalances diagonally at the lower right in asymmetric balance, leaving noticeably more empty space than graphics, clear even margins along every edge with nothing touching the border, nothing decorative added to the white space and no lettering, creating a witty, relaxed modern conceptual look.",
+    "traits": [
+      "Pure white conceptual editorial",
+      "Uniform monoline and flat fills",
+      "Thin black frame and looping tangle",
+      "Scale disproportion and sweeping arc",
+      "Single vivid hue and minimal black",
+      "Asymmetric whitespace, no lettering"
+    ],
+    "good": [
+      "Objects and still lifes with crisp outlines or natural lines and trails: a coiled handset cord, dripping honey, a kite in the sky, a bright flower",
+      "People or pets caught in an open gesture or playful motion: a twirling dancer in a red skirt, a kitten batting a string, a cyclist or mid-air leap",
+      "Scenes with a winding path or looping structure: a serpentine mountain road, a roller-coaster loop, a boardwalk by the sea",
+      "Bright photos with clear separation from the background and a standout saturated colour that carries cleanly into the looping line"
+    ],
+    "poor": [
+      "Crowded streets, busy interiors or group photos where every figure and object must stay, since the drawing reduces the scene to minimalist contours and a compact subject",
+      "Dark, moody or night photos meant to keep heavy shadows and deep tonal depth, since the design stays high-key and unshaded on pure white",
+      "ID photos, product shots or technical architecture needing true scale, multicolour gradients or intricate detail, since forms are simplified with scale play and one accent hue",
+      "Requests to fill the canvas edge to edge, decorate the empty space, or add titles and captions, since the layout keeps generous margins and carries no lettering"
+    ]
+  },
+  "ja": {
+    "name": "枠を越える単線",
+    "tagline": "写真を真っ白な地の極簡な輪郭と平塗りにまとめ、細い黒枠から飛び出す鮮やかな単線で小さな主体をつなぎます。",
+    "look": "上半分は元の写真のまま、写実的な光や質感、細部が残ります。下半分は真っ白な地に描くアメリカ風の概念的な編集イラストになり、写真の主体や小物、動きを極簡な輪郭と軽快な大小のずれにまとめ直します。太さの等しい単線と影のない平塗りで描き、極細の黒い幾何学枠の内側で途切れない自由線が密に絡んで枠外へ輪を伸ばし、大きな弧で主体へつながって線の疎密で形を示し、色相は写真に応じて変わりながら真っ白な地を広く保ち、鮮やかな主色とわずかな純黒の強い対比で軽やかに仕上げます。枠と線のかたまりを左寄りに据えて重心を置き、右下の小さな主体と対角で釣り合う非対称な構図とし、図より余白が明らかに多く、各辺に整った余白をとって縁には触れず、空白に飾りを足さず文字も入れない、機知とゆとりのある佇まいです。",
+    "traits": [
+      "真っ白な地の概念的編集イラスト",
+      "等幅の単線と影のない平塗り",
+      "極細の黒枠と枠を越える線のかたまり",
+      "大小のずれと弧でつなぐ主体",
+      "鮮やかな単一の主色とわずかな純黒",
+      "非対称な広い余白・文字なし"
+    ],
+    "good": [
+      "輪郭がはっきりし、糸や軌跡を連想させる小物や静物：受話器のカールコード、垂れる蜂蜜、空の凧、鮮やかな花",
+      "動きや姿勢が分かりやすい人やペット：裾を広げて回る踊り手、紐に手を伸ばす子猫、自転車や跳躍の瞬間",
+      "うねる道筋や輪の構造がある場面：つづら折りの山道、ジェットコースターの軌道、海辺の桟橋",
+      "明るく鮮明な主色があり、背景から主体が浮き立つ写真（純白の地に鮮やかな単線がすっきり映えます）"
+    ],
+    "poor": [
+      "人や建物、看板がぎっしり詰まり細部まで残したい賑やかな街並みや集合写真（極簡な輪郭と小さな主体に絞られます）",
+      "暗い雰囲気や夜景、重厚な陰影や豊かな階調をそのまま残したい写真（純白の地に明るく影のない平塗りになります）",
+      "正確な縮尺、多彩なグラデーション、精密な細部が必要な商品写真や建築図（大小のずれと単一主色で簡略化されます）",
+      "画面いっぱいに描き込みたい、余白に飾りを足したい、題名や文章を入れたい場合（広い余白を保ち文字は入りません）"
+    ]
+  },
+  "ko": {
+    "name": "틀을 넘는 단선",
+    "tagline": "사진을 순백 바탕의 간결한 윤곽과 평칠로 다듬고, 가는 검은 틀을 넘어 감기는 선명한 단선으로 작은 주체를 잇습니다.",
+    "look": "위쪽은 원래 사진 그대로여서 실제 빛과 질감, 세부가 남습니다. 아래쪽은 순백 바탕 위의 미국식 개념 편집 일러스트로 바뀌어, 사진 속 주체와 사물, 움직임을 간결한 윤곽으로 추려내고 경쾌한 크기 어긋남을 줍니다. 굵기가 고른 단선과 그림자 없는 평칠만으로 그리며, 아주 가는 검은 기하학 틀이 경계를 잡는 가운데 끊어지지 않는 자유선이 틀 안에서 촘촘히 감겼다가 틀 밖으로 느슨한 고리를 그리며 빠져나와 큰 호를 타고 단순해진 주체로 이어져 선의 성기고 촘촘함으로 형태를 드러내고, 색조는 사진을 따라 바뀌되 밝고 선명한 기조를 유지해 순백 바탕이 대부분을 차지하고 사진에서 끌어낸 선명한 주색이 선 뭉치와 작은 세부를 관통해 아주 적은 순흑과 뚜렷한 대비를 이루며 말끔하고 경쾌합니다. 틀과 선 뭉치를 왼쪽 편으로 눌러 중심을 잡고 오른쪽 아래의 작은 주체가 대각선으로 균형을 맞추는 비대칭 구도를 취하며, 아래쪽 화면은 그림보다 빈 공간이 확연히 많고 가장자리마다 고른 여백을 두어 화면 끝에 닿지 않으며, 빈 곳에 장식을 더하지 않고 글자도 전혀 넣지 않아 재치 있고 여유로운 현대적 개념미를 보여 줍니다.",
+    "traits": [
+      "순백 바탕의 개념 편집 일러스트",
+      "고른 굵기의 단선과 무음영 평칠",
+      "가는 검은 기하학 틀과 틀을 넘는 선 뭉치",
+      "크기 어긋남과 큰 호로 이은 작은 주체",
+      "선명한 단일 주색과 최소한의 순흑",
+      "비대칭 넓은 여백과 무문자"
+    ],
+    "good": [
+      "윤곽이 또렷하거나 자연스러운 선과 흐름이 있는 사물과 정물: 수화기 코일 선, 흐르는 꿀, 하늘의 연, 선명한 꽃",
+      "움직임과 자세가 분명한 사람과 반려동물: 붉은 치마를 펼쳐 도는 무용수, 실을 향해 손을 뻗은 아기 고양이, 자전거를 타는 모습",
+      "굽이치는 길이나 고리 모양 동선이 살아 있는 장면: 굽이진 산길, 롤러코스터 궤도, 바다로 뻗은 나무 다리",
+      "배경과 주체가 깔끔하게 갈라지고 또렷한 원색이 돋보이는 밝은 사진(순백 바탕 위의 선명한 단선으로 잘 옮겨집니다)"
+    ],
+    "poor": [
+      "사람, 건물, 소품이 빼곡하고 세부까지 모두 남겨야 하는 번잡한 거리나 단체 사진(간결한 윤곽과 작은 주체로 압축됩니다)",
+      "어둡고 묵직한 분위기, 야경, 깊은 그림자와 풍부한 명암을 지켜야 하는 사진(순백 바탕 위의 밝고 그림자 없는 평칠이 됩니다)",
+      "정확한 비례, 다채로운 그라데이션, 정밀한 세부가 필요한 제품 사진이나 건축 기록(크기 어긋남과 단일 주색으로 단순화됩니다)",
+      "화면 끝까지 가득 채우거나 빈 공간에 장식을 넣고, 제목이나 문구를 쓰고 싶은 경우(고른 여백을 지키며 글자가 없습니다)"
+    ]
+  },
+  "ar": {
+    "name": "خط مفرد يعبر الإطار",
+    "tagline": "يحوّل صورتك إلى خطوط مبسّطة وملء مسطّح على خلفية بيضاء نقية، مع خط زاهٍ يلتفّ ويعبر إطاراً رفيعاً ليصل بعنصر صغير.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، بما فيها من ضوء طبيعي وملمس وتفاصيل حقيقية. يصير النصف السفلي رسماً تحريرياً مفاهيمياً أمريكياً على خلفية بيضاء نقية، يستخلص موضوع الصورة والأشياء والحركة في خطوط خارجية بالغة التبسيط مع مفارقة مرحة في المقاييس. يُرسم بخط مفرد منتظم السُمك وملء مسطّح بلا ظلال، إذ يحدّد إطار هندسي أسود بالغ الرقّة مجالاً واضحاً بينما يلتفّ خط حرّ متصل بكثافة داخله ثم يخرج من الإطار في حلقات طليقة ويمتدّ في قوس واسع ليصل بالعنصر المبسّط، فيبني الشكل بكثافة الخط وتخلخله؛ وتتبع الألوان الصورة وتستقرّ في نغمة عالية الإضاءة وزاهية يغلب فيها البياض النقي، ويجري لون رئيسي مشبع مأخوذ من الصورة عبر كتلة الخطوط وتفصيل صغير في تباين حاد مع لمسة ضئيلة من الأسود الخالص، بإحساس نظيف وخفيف ومرح. يرسو الإطار وكتلة الخطوط إلى يسار الوسط لتثبيت الثقل البصري ويقابلهما قطرياً في أسفل اليمين العنصر الصغير لتوازن غير متناظر، مع مساحة فارغة تفوق الرسوم بوضوح وهوامش منتظمة من الجهات كلها من دون أن يلامس شيء الحافة، وبلا أي زخرفة في الفراغ وبلا أي كتابة، في جمالية مفاهيمية حديثة ذكية ومسترخية.",
+    "traits": [
+      "رسم تحريري مفاهيمي على خلفية بيضاء",
+      "خط مفرد منتظم وملء مسطّح بلا ظلال",
+      "إطار أسود رفيع وخطوط ملتفة عابرة",
+      "مفارقة مقاييس وقوس يصل بالعنصر",
+      "لون زاهٍ واحد ولمسة سوداء ضئيلة",
+      "فراغ غير متناظر وهوامش منتظمة بلا كتابة"
+    ],
+    "good": [
+      "الأشياء والطبيعة الصامتة ذات الشكل الواضح أو الخيط والانسياب: سماعة هاتف بسلك لولبي، عسل ينساب، طائرة ورقية في السماء، زهرة زاهية",
+      "الأشخاص أو الحيوانات الأليفة في حركة واضحة ومفتوحة: راقصة بفستان متماوج، قطة صغيرة تمدّ كفّها نحو خيط، راكب دراجة أو قفزة خفيفة",
+      "المشاهد ذات المسار المتعرّج أو الحلقات الواضحة: طريق جبلي متعرّج، مسار أفعوانية، رصيف خشبي على البحر",
+      "الصور المشرقة التي يفصل فيها الموضوع عن الخلفية ويبرز فيها لون زاهٍ واضح يسهل تحويله إلى خط حيوي على البياض"
+    ],
+    "poor": [
+      "المشاهد المزدحمة بالأشخاص والمباني والتفاصيل الكثيرة المطلوب الإبقاء عليها كلها، فالأسلوب يختزلها إلى خطوط مبسّطة وعنصر صغير",
+      "الصور الليلية أو القاتمة التي يُراد فيها الحفاظ على الظلال الثقيلة والجو الداكن، لأن التصميم يلتزم ببياض نقي وملء مسطّح بلا ظلال",
+      "صور المنتجات أو المباني أو المستندات التي تتطلب نسباً دقيقة وتدرّجات لونية متعددة وتفاصيل محكمة، إذ يعتمد الرسم مفارقة المقاييس ولوناً رئيسياً واحداً",
+      "طلب ملء الصفحة حتى الحواف أو إضافة زخارف في الفراغ أو كتابة عناوين ونصوص، فالتصميم يحافظ على هوامش واضحة وبلا أي كتابة"
+    ]
+  }
+}
