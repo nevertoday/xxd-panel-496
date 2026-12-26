@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 496｜Frame-Breaking Monoline: keeps the photo and turns its subject, objects and motion into an American conceptual editorial illustration on pure white. Minimalist contours with playful scale disproportion anchor a razor-thin black geometric frame on the left, where a continuous uniform monoline coils densely inside, breaks out in loose loops and trails a sweeping arc to a compact lower-right subject. Unshaded flat fills and line density build form in one vivid photo-derived hue against minimal pure black, with ample empty white space, even margins and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-496 or asks for a conceptual editorial illustration, frame-breaking monoline or minimalist single-line artwork from a photo.",
-  "short_description": "单线破框：把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体",
+  "short_description": "细线绕黑框·无阴影平涂·专栏小插图：把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体",
   "zh-CN": {
-    "name": "单线破框",
+    "name": "细线绕黑框·无阴影平涂·专栏小插图",
+    "old_name": "单线破框",
+    "open": "嫌平涂轮廓太素，试试白底加个细黑框，再甩团打圈细线。线团偏左缠紧，拉条长弧溜到右下角，无字也不空。",
+    "points": [
+      {
+        "title": "大小绿狐狸一问一答",
+        "text": "草地腾空的狐狸那张，赤狐涂成草地嫩绿在左框低头下扑，绿线绕出框拉到右下，连着只迷你小狐狸。小的仰头朝左上，和大的正好一俯一仰，中间搭着根绿线，像隔着白底在一问一答。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "大盆栽牵出迷你苗",
+        "text": "白盆龟背竹那张，左框大叶撑出框外，盆底黑线拉到右下绕个圈，圈里坐着单片叶的迷你盆栽。黑线把视线从满框大叶牵过去，撑框大盆缩成一叶小苗，像大盆栽遛着个袖珍分身。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "这招叫「对角配重」：左框压住大块，再用一根自由线破框拉到右下，挂个小块找平衡。换别的画风也灵，比如画水墨猫，左框画大猫，甩出墨线到右下牵条小鱼，重心一样稳。",
+    "trick_prompt": "纯白底色，偏左细黑方框稳住大主体，一条等粗自由线在框内盘结破框打圈，向右下角拉长弧牵出迷你小体量作对角配重，留匀齐白边，不加文字。",
+    "when": "泳池划水、海面冲浪这类带水花轨迹的抓拍，草地跃起的动物，或是桌上一盆舒展的绿植，都很合拍。",
     "tagline": "把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体。",
     "look": "上半留着原照片，真实的摄影风貌、细节和现场光影都在。下半换成纯白底色上的美式概念编辑插画：从照片里提炼出主体、物件与动态，概括成极简轮廓并作出轻快的尺度错位。画法用等粗单线搭配无阴影平涂，先以细黑几何框定出边界，再让连续自由线在框内盘结聚密、破框打圈，并拉出弧线牵连到概括后的主体，靠线条疏密显出形体；色相随照片而变，锁定高调鲜亮基调，纯白底占绝大部分，只用从照片取来的高纯主色贯通线簇与局部细节，与极少纯黑形成鲜明对比，洁净明快、轻盈俏皮。细黑框与线簇落在偏左位置稳住重心，右下用小体量主体对角配重成非对称均衡，下半画面空白明显多于图形，各边留出清楚匀齐的页边距且不碰画边，空白处不添装饰，也不配任何文字，透出机智松弛的现代观念气息。",
     "traits": [
